@@ -1,0 +1,3 @@
+Para que serve o componente e as variáveis num site com 200 receitas:
+O componente garante que as 200 receitas tenham a mesma cara: uma mudança no cartão original atualiza todas as cópias de uma vez, sem editar uma por uma.
+As variáveis de cor centralizam a identidade visual: trocar a cor de destaque num só lugar muda todos os cartões, sem risco de esquecer algum ou usar tons diferentes.
